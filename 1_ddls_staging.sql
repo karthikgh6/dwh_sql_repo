@@ -23,7 +23,8 @@ CREATE TABLE stgdb.stg_transactions (
     TransactionDate DATE,
     TransactionFee DECIMAL(18,2),
     TransactionID VARCHAR(50),
-    TransactionType VARCHAR(50));
+    TransactionType VARCHAR(50)
+);
 
 CREATE TABLE stgdb.stg_payments (
     Amount DECIMAL(18,2),
